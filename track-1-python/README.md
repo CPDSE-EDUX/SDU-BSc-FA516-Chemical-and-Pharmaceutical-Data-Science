@@ -9,10 +9,10 @@ No prior Python is assumed.
 
 ## Topics
 
-- **Python basics**: variables, types and operators; if/else and loops; functions
-- **Lists & data structures**: lists, tuples, sets, dictionaries, comprehensions
-- **Cheminformatics with Python**: installing RDKit, molecules from SMILES, drawing them
-- **NumPy, SciPy and pandas**: arrays, DataFrames, statistics and curve fitting
+- **Python basics**: variables, types & operators, control flow with if/else & loops, writing & calling functions, applying small functions across a list (optional)
+- **Lists & data structures**: lists, tuples & sets, dictionaries & key-value pairs, list comprehensions & generators, looping with pairs & positions, containers for counting, grouping & queues (optional)
+- **Cheminformatics with Python**: installing & importing RDKit, creating molecules from SMILES, drawing & visualising molecules, generating and accessing 3D conformers (optional)
+- **NumPy, SciPy and pandas**: NumPy arrays & vectorised operations, loading & slicing pandas DataFrames, SciPy statistics & optimisation, pandas GroupBy with split, apply & combine (optional)
 
 ## The Two Classes
 
@@ -22,7 +22,7 @@ No prior Python is assumed.
 | [2](class/) | Cheminformatics with Python, [NumPy](https://numpy.org/), [SciPy](https://scipy.org/) and [pandas](https://pandas.pydata.org/) |
 
 ## Material
-Video lectures for [FA516 Track 1: Python Introduction](https://www.youtube.com/playlist?list=PLPGni0RdwIj0) are available online.
+Video lectures for [FA516 Track 1: Python Fundamentals](https://www.youtube.com/playlist?list=PLPGni0RdwIj0) are available online.
 
 For each video there is a short exercise in `prepare/`.
 
