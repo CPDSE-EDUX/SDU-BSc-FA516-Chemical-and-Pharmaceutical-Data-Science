@@ -18,12 +18,12 @@ Assumes track 1.
 
 | Class | Covers |
 |---|---|
-| [1](class/) | Chemical data types and formats from [PubChem](https://pubchem.ncbi.nlm.nih.gov/) and [ChEMBL](https://www.ebi.ac.uk/chembl/), preprocessing and cleaning |
-| [2](class/) | Exploratory data analysis and visualization with [Matplotlib](https://matplotlib.org/) |
+| [1](class/class-exercise-2.1.ipynb) | Chemical data types and formats from [PubChem](https://pubchem.ncbi.nlm.nih.gov/) and [ChEMBL](https://www.ebi.ac.uk/chembl/), preprocessing and cleaning |
+| [2](class/class-exercise-2.2.ipynb) | Removing duplicate structures, filling missing values, and a first look at the cleaned data with [Matplotlib](https://matplotlib.org/) |
 
 ## Material
 Video lectures for [FA516 Track 2: Data Science Foundations](https://www.youtube.com/playlist?list=PLJE0WT1MFEvs) are available online.
 
 For each video there is a short exercise in `prepare/`.
 
-For each 2 h class there is a worksheet in `class/`
+For each 2 h class there is a worksheet in `class/`.

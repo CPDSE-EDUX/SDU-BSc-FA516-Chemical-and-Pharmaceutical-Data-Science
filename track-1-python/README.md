@@ -18,12 +18,12 @@ No prior Python is assumed.
 
 | Class | Covers |
 |---|---|
-| [1](class/) | [Python](https://www.python.org/) basics and data structures |
-| [2](class/) | Cheminformatics with Python, [NumPy](https://numpy.org/), [SciPy](https://scipy.org/) and [pandas](https://pandas.pydata.org/) |
+| [1](class/class-exercise-1.1.ipynb) | [Python](https://www.python.org/) basics and data structures |
+| [2](class/class-exercise-1.2.ipynb) | Cheminformatics with Python, [NumPy](https://numpy.org/), [SciPy](https://scipy.org/) and [pandas](https://pandas.pydata.org/) |
 
 ## Material
 Video lectures for [FA516 Track 1: Python Fundamentals](https://www.youtube.com/playlist?list=PLPGni0RdwIj0) are available online.
 
 For each video there is a short exercise in `prepare/`.
 
-For each 2 h class there is a worksheet in `class/`
+For each 2 h class there is a worksheet in `class/`.

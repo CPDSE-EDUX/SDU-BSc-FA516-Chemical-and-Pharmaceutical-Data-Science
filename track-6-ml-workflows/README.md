@@ -18,12 +18,12 @@ Assumes tracks 1 to 5.
 
 | Class | Covers |
 |---|---|
-| [1](class/) | Cross-validation with [scikit-learn](https://scikit-learn.org/), data leakage, and holding out whole compound series to score a model on new scaffolds |
-| [2](class/) | Pipelines, choosing hyperparameters with a grid search, and a notebook anyone can run again |
+| [1](class/class-exercise-6.1.ipynb) | Cross-validation with [scikit-learn](https://scikit-learn.org/), data leakage, and holding out whole compound series to score a model on new scaffolds |
+| [2](class/class-exercise-6.2.ipynb) | Pipelines, choosing hyperparameters with a grid search, and a notebook anyone can run again |
 
 ## Material
 Video lectures for [FA516 Track 6: ML Workflows](https://www.youtube.com/playlist?list=PLWzr43eaR8vI) are available online.
 
-**NB: Not ready yet** For each video there is a short exercise in `prepare/`.
+For each video there is a short exercise in `prepare/`.
 
-**NB: Not ready yet** For each 2 h class there is a worksheet in `class/`
+For each 2 h class there is a worksheet in `class/`.

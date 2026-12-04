@@ -14,15 +14,14 @@ afterwards.
 
 ## How the Course Works
 
-The course is *not* a sequence of lectures. It is **eight tracks**, and every track works
+The course is *not* a sequence of lectures. It is **six tracks**, and every track works
 the same way.
 
-Tracks 1-6 are mandatory and build on each other: Python fundamentals, data science
+The tracks are mandatory and build on each other: Python fundamentals, data science
 foundations, cheminformatics, statistical learning, classification, and machine learning
-workflows. Tracks 7 and 8, deep learning and generative modelling, are **voluntary**.
-Nobody is examined in them.
+workflows.
 
-Each mandatory track has the same rhythm:
+Each track has the same rhythm:
 
 | | |
 |---|---|
@@ -52,17 +51,14 @@ modification.
     └── class/                     # the 2 h in-class worksheets, one per class
 ```
 
-Tracks appear here as their exercises are finished, so this list grows during the
-semester.
-
-| Track | Topics | Classes | Status |
-|---|---|---|---|
-| [Track 1: Python Fundamentals](track-1-python/) | Python basics, lists & data structures, cheminformatics with Python, NumPy, SciPy and pandas | 2 | mandatory |
-| [Track 2: Data Science Foundations](track-2-data-science/) | Chemical data types & formats, preprocessing & cleaning, EDA & visualization | 2 | mandatory |
-| [Track 3: Cheminformatics](track-3-cheminformatics/) | SMILES & stereochemistry, molecular descriptors, fingerprints | 2 | mandatory |
-| [Track 4: Statistical Learning](track-4-statistical-learning/) | Linear regression, multiple & polynomial regression | 2 | mandatory |
-| [Track 5: Classification](track-5-classification/) | k-NN & decision trees, SVM & random forests | 2 | mandatory |
-| [Track 6: ML Workflows](track-6-ml-workflows/) | Cross-validation & honest splitting, pipelines & reproducible workflows | 2 | mandatory |
+| Track | Topics |
+|---|---|
+| [Track 1: Python Fundamentals](track-1-python/) | Python basics, lists & data structures, cheminformatics with Python, NumPy, SciPy and pandas |
+| [Track 2: Data Science Foundations](track-2-data-science/) | Chemical data types & formats, preprocessing & cleaning, EDA & visualization |
+| [Track 3: Cheminformatics](track-3-cheminformatics/) | SMILES & stereochemistry, molecular descriptors, fingerprints |
+| [Track 4: Statistical Learning](track-4-statistical-learning/) | Linear regression, multiple & polynomial regression |
+| [Track 5: Classification](track-5-classification/) | k-NN & decision trees, SVM & random forests |
+| [Track 6: ML Workflows](track-6-ml-workflows/) | Cross-validation & honest splitting, pipelines & reproducible workflows |
 
 Videos are on YouTube, one playlist per track, linked from each track's README and from
 itslearning.

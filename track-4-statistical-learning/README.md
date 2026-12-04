@@ -19,12 +19,12 @@ Assumes tracks 1 to 3.
 
 | Class | Covers |
 |---|---|
-| [1](class/) | Linear regression with [SciPy](https://scipy.org/): fitting a straight line, judging the fit and seeing where it goes wrong |
-| [2](class/) | Multiple and polynomial regression, reading the coefficients, and overfitting |
+| [1](class/class-exercise-4.1.ipynb) | Linear regression with [SciPy](https://scipy.org/): fitting a straight line, judging the fit and seeing where it goes wrong |
+| [2](class/class-exercise-4.2.ipynb) | Multiple regression with several descriptors, comparing against a baseline model, and reading the coefficients |
 
 ## Material
 Video lectures for [FA516 Track 4: Statistical Learning](https://www.youtube.com/playlist?list=PLGWXuesSP4Gs) are available online.
 
 For each video there is a short exercise in `prepare/`.
 
-**NB: Not ready yet** For each 2 h class there is a worksheet in `class/`
+For each 2 h class there is a worksheet in `class/`.

@@ -19,12 +19,12 @@ Assumes tracks 1 to 4.
 
 | Class | Covers |
 |---|---|
-| [1](class/) | From a measured potency to an active/inactive label, k-nearest neighbours and decision trees with [scikit-learn](https://scikit-learn.org/), and judging a classifier with the confusion matrix, precision and recall |
-| [2](class/) | Support vector machines and random forests, and comparing classifiers on one split with ROC curves |
+| [1](class/class-exercise-5.1.ipynb) | From a measured potency to an active/inactive label, k-nearest neighbours and decision trees with [scikit-learn](https://scikit-learn.org/), and judging a classifier with the confusion matrix, precision and recall |
+| [2](class/class-exercise-5.2.ipynb) | Support vector machines and random forests, and comparing classifiers on one split with ROC curves |
 
 ## Material
-Video lectures for [FA516 Track 5: Classification](https://youtube.com/playlist?list=PLX0yIHAbdGi4) are available online.
+Video lectures for [FA516 Track 5: Classification](https://www.youtube.com/playlist?list=PLX0yIHAbdGi4) are available online.
 
-**NB: Not ready yet** For each video there is a short exercise in `prepare/`.
+For each video there is a short exercise in `prepare/`.
 
-**NB: Not ready yet** For each 2 h class there is a worksheet in `class/`
+For each 2 h class there is a worksheet in `class/`.

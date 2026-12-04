@@ -18,12 +18,12 @@ Assumes tracks 1 and 2.
 
 | Class | Covers |
 |---|---|
-| [1](class/) | [SMILES](https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html), stereochemistry and molecular descriptors with [RDKit](https://www.rdkit.org/) |
-| [2](class/) | Fingerprints, Morgan fingerprints and Tanimoto similarity |
+| [1](class/class-exercise-3.1.ipynb) | [SMILES](https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html), stereochemistry and molecular descriptors with [RDKit](https://www.rdkit.org/) |
+| [2](class/class-exercise-3.2.ipynb) | Fingerprints, Morgan fingerprints and Tanimoto similarity |
 
 ## Material
 Video lectures for [FA516 Track 3: Cheminformatics](https://www.youtube.com/playlist?list=PLIqRghx8uhyE) are available online.
 
 For each video there is a short exercise in `prepare/`.
 
-For each 2 h class there is a worksheet in `class/`
+For each 2 h class there is a worksheet in `class/`.
