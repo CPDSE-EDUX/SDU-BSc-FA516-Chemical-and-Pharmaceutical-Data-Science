@@ -7,7 +7,7 @@ authors:
     given-names: "Casper"
     affiliation: "CPDSE, University of Southern Denmark"
     orcid: "https://orcid.org/0000-0002-5638-1346"
-version: "2026.0"
+version: "2027.0"
 date-released: "2026-12-04"
 license: CC-BY-4.0
 url: "https://github.com/CPDSE-EDUX/SDU-BSc-FA516-Chemical-and-Pharmaceutical-Data-Science"
